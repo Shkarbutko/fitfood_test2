@@ -1,0 +1,32 @@
+# ---------- frontend ----------
+.git
+.gitignore
+.dockerignore
+Dockerfile
+node_modules
+dist
+.output
+.vite
+.cache
+.tanstack
+.workspace
+
+# IDE
+.vscode
+.idea
+
+# Логи и OS-мусор
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Lock files not used by the npm-based container build
+yarn.lock
+pnpm-lock.yaml
+
+# CI/тесты/прочая документация
+.github
+docs
+*.md
